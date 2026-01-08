@@ -1,0 +1,7 @@
+<linker>
+    <!-- 保留 TextMesh Pro 必要的代码 -->
+    <assembly fullname="Unity.TextMeshPro" preserve="all"/>
+    
+    <!-- 保留微信 SDK 必要的代码 -->
+    <assembly fullname="WeChatWASM" preserve="all"/>
+</linker>
